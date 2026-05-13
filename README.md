@@ -1,4 +1,4 @@
-Codes for pFedCLIP and other baselines. We will release a full document after acceptance.
+Codes for FedImageCLIP and other baselines.
 
 
 ## Requirements
